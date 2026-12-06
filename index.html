@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SafeLoop SMS — Support</title>
+<style>
+  :root{--ink:#0e2139;--muted:#5a6b80;--line:#dde5ee;--accent:#0a5fab;--paper:#f3f6fa}
+  @media (prefers-color-scheme: dark){
+    :root{--ink:#e6ecf4;--muted:#9fb0c4;--line:#243245;--accent:#6cb6ff;--paper:#0b131f}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+       font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:720px;margin:0 auto;padding:48px 20px 72px}
+  h1{font-size:34px;line-height:1.2;margin:0 0 6px;letter-spacing:-.4px}
+  h2{font-size:20px;margin:40px 0 10px}
+  h3{font-size:17px;margin:26px 0 6px}
+  p,li{color:var(--ink)}
+  .lede{color:var(--muted);margin:0 0 28px}
+  a{color:var(--accent)}
+  .card{background:rgba(127,127,127,.08);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0}
+  .small{font-size:14px;color:var(--muted)}
+  nav{margin-bottom:34px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+  nav a{margin-right:18px;text-decoration:none;font-weight:600}
+  footer{margin-top:52px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="./">Support</a><a href="privacy.html">Privacy</a></nav>
+
+  <h1>SafeLoop SMS — Support</h1>
+  <p class="lede">A Safety Management System for US flight operations, built to 14 CFR Part 5.</p>
+
+  <div class="card">
+    <strong>Contact</strong><br>
+    <a href="mailto:info@aerostudyai.com">info@aerostudyai.com</a><br>
+    <span class="small">Please include your app version (More → Report a problem shows it), your iOS version, and what you were doing when it happened. Replies usually go out within a few days.</span>
+  </div>
+
+  <h2>Frequently asked</h2>
+
+  <h3>Do I need an account or an internet connection?</h3>
+  <p>No. SafeLoop is local-first: the whole product works on one device with no server and no sign-in. An account adds two things — syncing records to a second device, and the subscription that covers your company.</p>
+
+  <h3>Nothing is syncing.</h3>
+  <p>Three switches all have to be on, and the app says which one is missing: syncing enabled, your approval given, and a server address entered. They are together in More → Sync.</p>
+
+  <h3>What does the subscription cover?</h3>
+  <p>One annual subscription covers an entire organization — every instructor, student and mechanic, with no per-person charge. It is bought once, by whoever sets the company up, at the end of the setup wizard.</p>
+
+  <h3>The subscription expired. Did we lose our records?</h3>
+  <p>No. An expired subscription stops new writes; the records stay readable and exportable, because they are evidence a regulator may ask for. Renewing restores writing.</p>
+
+  <h3>Somebody cannot sign in.</h3>
+  <p>After several wrong passcodes an account locks itself for a while. If the passcode is genuinely lost, write to the address above: we can send that person a reset link, which only ever goes to their own email address — never to us, and never to you.</p>
+
+  <h3>How do I add my colleagues?</h3>
+  <p>From the app: More → Invitations. Each invitation is a single-use link for one person and one role, and it expires.</p>
+
+  <h3>Can you read our safety reports?</h3>
+  <p>Not unless you switch it on. See the <a href="privacy.html">privacy policy</a> — the short version is that your records are yours, support sees only metadata, and an anonymous reporter's identity is encrypted with a key that never leaves the device, so nobody outside your company can reach it at all.</p>
+
+  <h3>How do I delete my account?</h3>
+  <p>More → Delete account. Your sign-in is removed and your email address is released. The safety records stay with your operator, because 14 CFR 5.97 requires them to be kept and 5.95 requires a signature saying who wrote them. If you are the only accountable executive or the only safety manager, you have to hand that role over first.</p>
+
+  <h3>Is SafeLoop approved by the FAA?</h3>
+  <p>No, and no software can be. SafeLoop shows which of your records covers which section of Part 5; the Declaration of Compliance is submitted by your accountable executive.</p>
+
+  <footer>SafeLoop SMS · Not affiliated with or endorsed by the FAA.</footer>
+</div>
+</body>
+</html>
