@@ -26,12 +26,12 @@
   /* Two abreast where there is room, and each one capped: a 9:16 frame
      across a 720px column is a metre of phone on a desktop screen. */
   .films{display:grid;gap:22px;margin:18px 0 6px;
-         grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+         grid-template-columns:repeat(auto-fit,minmax(260px,330px))}
   /* 9:16, because both recordings are a phone held upright. A 16:9 box
      would letterbox them into a tall strip of black with the app in a
      column down the middle. */
   .film{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
-  .film iframe{display:block;width:100%;aspect-ratio:9/16;border:0}
+  .film video{display:block;width:100%;aspect-ratio:59/128;background:#000}
   .film .cap{background:rgba(127,127,127,.08);padding:12px 16px}
   .film .cap strong{display:block}
   footer{margin-top:52px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
@@ -51,24 +51,18 @@
   </div>
 
   <h2>See it working</h2>
-  <p class="small">Two screen recordings of the app itself, no narration. They are hosted on Google Drive; if your network blocks it, write to the address above and we will send the files.</p>
+  <p class="small">A recording of the app itself, with no narration. Four minutes, served from this site &mdash; nothing to sign in to.</p>
 
   <div class="films">
     <div class="film">
-      <iframe src="https://drive.google.com/file/d/16YLVNJVgkEFG_Bz6zoWc5ngSYVmktOO1/preview"
-              allow="autoplay" allowfullscreen title="Setting up your company"></iframe>
+      <video controls preload="metadata" playsinline
+             poster="media/inside-poster.jpg">
+        <source src="media/inside.mp4" type="video/mp4">
+        Your browser cannot play this video. <a href="media/inside.mp4">Download it instead.</a>
+      </video>
       <div class="cap">
-        <strong>Setting up your company</strong>
-        <span class="small">The whole first run: your company and certificate type, the accountable executive, who manages the SMS, and the two plans with the fortnight free.</span>
-      </div>
-    </div>
-
-    <div class="film">
-      <iframe src="https://drive.google.com/file/d/1hMBpMZ9G43g6uID8QgQ1j7RKvrpc6r2V/preview"
-              allow="autoplay" allowfullscreen title="A day in the app"></iframe>
-      <div class="cap">
-        <strong>A day in the app</strong>
-        <span class="small">Today, with what has passed its triage target; the eight &#167;5.71 data sources and which of them have nothing in them yet; a FRAT; and filing a report.</span>
+        <strong>Inside the app</strong>
+        <span class="small">The triage queue; a hazard taken through SRM &mdash; the five elements of &#167;5.53(b), then severity and likelihood on the &#167;5.55 matrix; the Part 5 compliance matrix with its gaps showing; people and what each role may do; a FRAT template published to pilots; and the settings that describe the operation. It runs on the demo company, so every name and address in it is invented.</span>
       </div>
     </div>
   </div>
