@@ -23,6 +23,17 @@
   .small{font-size:14px;color:var(--muted)}
   nav{margin-bottom:34px;padding-bottom:16px;border-bottom:1px solid var(--line)}
   nav a{margin-right:18px;text-decoration:none;font-weight:600}
+  /* Two abreast where there is room, and each one capped: a 9:16 frame
+     across a 720px column is a metre of phone on a desktop screen. */
+  .films{display:grid;gap:22px;margin:18px 0 6px;
+         grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  /* 9:16, because both recordings are a phone held upright. A 16:9 box
+     would letterbox them into a tall strip of black with the app in a
+     column down the middle. */
+  .film{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+  .film iframe{display:block;width:100%;aspect-ratio:9/16;border:0}
+  .film .cap{background:rgba(127,127,127,.08);padding:12px 16px}
+  .film .cap strong{display:block}
   footer{margin-top:52px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 </style>
 </head>
@@ -39,6 +50,29 @@
     <span class="small">Please include your app version (More → Report a problem shows it), your iOS version, and what you were doing when it happened. Replies usually go out within a few days.</span>
   </div>
 
+  <h2>See it working</h2>
+  <p class="small">Two screen recordings of the app itself, no narration. They are hosted on Google Drive; if your network blocks it, write to the address above and we will send the files.</p>
+
+  <div class="films">
+    <div class="film">
+      <iframe src="https://drive.google.com/file/d/16YLVNJVgkEFG_Bz6zoWc5ngSYVmktOO1/preview"
+              allow="autoplay" allowfullscreen title="Setting up your company"></iframe>
+      <div class="cap">
+        <strong>Setting up your company</strong>
+        <span class="small">The whole first run: your company and certificate type, the accountable executive, who manages the SMS, and the two plans with the fortnight free.</span>
+      </div>
+    </div>
+
+    <div class="film">
+      <iframe src="https://drive.google.com/file/d/1hMBpMZ9G43g6uID8QgQ1j7RKvrpc6r2V/preview"
+              allow="autoplay" allowfullscreen title="A day in the app"></iframe>
+      <div class="cap">
+        <strong>A day in the app</strong>
+        <span class="small">Today, with what has passed its triage target; the eight &#167;5.71 data sources and which of them have nothing in them yet; a FRAT; and filing a report.</span>
+      </div>
+    </div>
+  </div>
+
   <h2>Frequently asked</h2>
 
   <h3>Do I need an account or an internet connection?</h3>
@@ -48,7 +82,8 @@
   <p>Three switches all have to be on, and the app says which one is missing: syncing enabled, your approval given, and a server address entered. They are together in More → Sync.</p>
 
   <h3>What does the subscription cover?</h3>
-  <p>One annual subscription covers an entire organization — every instructor, student and mechanic, with no per-person charge. It is bought once, by whoever sets the company up, at the end of the setup wizard.</p>
+  <p>One subscription covers an entire organization — every instructor, student and mechanic, with no per-person charge. It is bought once, by whoever sets the company up, at the end of the setup wizard.</p>
+  <p>Two plans, both opening with a <strong>two-week free trial</strong>: $999 a year, or $99 a month. Apple charges for whichever you chose, and there is no contract and no minimum term — cancel at any time from Settings → your name → Subscriptions. One trial per Apple Account, and it turns into the paid plan by itself unless you cancel before it ends.</p>
 
   <h3>The subscription expired. Did we lose our records?</h3>
   <p>No. An expired subscription stops new writes; the records stay readable and exportable, because they are evidence a regulator may ask for. Renewing restores writing.</p>
